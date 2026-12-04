@@ -70,16 +70,16 @@ export default function Navbar() {
             <Link href="/" className="flex items-center gap-0">
               <img
                 src="/logo-dark.jpg"
-                alt="TrackPoint Logo"
-                className="h-14 w-18 block dark:hidden -mr-3.5 mt-1"
+                alt="TrackOra Logo"
+                className="h-14 w-18 block dark:hidden -mr-1.5 mt-1"
               />
               <img
                 src="/logo-light.png"
-                alt="TrackPoint Logo"
+                alt="TrackOra Logo"
                 className="h-14 w-18 hidden dark:block -mr-3.5 mt-1"
               />
               <span className="text-xl font-bold text-black dark:text-white relative top-1">
-                TrackPoint
+                TrackOra
               </span>
             </Link>
           </div>

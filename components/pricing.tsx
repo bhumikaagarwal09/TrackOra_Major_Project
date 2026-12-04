@@ -72,7 +72,7 @@ export default function Pricing() {
       <div className="w-full max-w-6xl space-y-14">
         <div className="text-center space-y-3">
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-extrabold text-gray-900 dark:text-white">
-            Trackpoint Pricing Plans
+            TrackOra Pricing Plans
           </h2>
           <p className="text-black dark:text-white max-w-2xl mx-auto">
             Simple, transparent pricing. Pay once and use forever.

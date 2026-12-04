@@ -6,7 +6,7 @@ export default function Testimonials() {
       name: "Rohit Sharma",
       role: "Sales Manager",
       feedback:
-        "TrackPoint CRM streamlined our lead management. The dashboard keeps our team aligned and helps us close deals faster.",
+        "TrackOra CRM streamlined our lead management. The dashboard keeps our team aligned and helps us close deals faster.",
     },
     {
       name: "Anjali Mehta",
@@ -36,7 +36,7 @@ export default function Testimonials() {
             Trusted by Growing Businesses
           </h2>
           <p className="text-xl text-black dark:text-white max-w-2xl mx-auto">
-            See what professionals are saying about using TrackPoint CRM.
+            See what professionals are saying about using TrackOra CRM.
           </p>
         </div>
 

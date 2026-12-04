@@ -1,4 +1,5 @@
 "use client";
+import { signIn } from "next-auth/react";
 
 export default function SignInPage() {
   return (
@@ -15,9 +16,7 @@ export default function SignInPage() {
         </div>
 
         <button
-          onClick={() =>
-            window.location.assign("/api/auth/signin/google?callbackUrl=%2F")
-          }
+          onClick={() => void signIn("google", { callbackUrl: "/" })}
           className="w-full flex items-center justify-center gap-3 rounded-lg border border-slate-300 dark:border-slate-700 py-3 text-sm font-medium text-black dark:text-white"
         >
           <img

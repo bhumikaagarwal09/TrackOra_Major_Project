@@ -11,9 +11,9 @@ const Footer = () => {
       <div className="w-[90%] sm:w-[85%] md:w-[80%] mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 text-center sm:text-left">
         <div>
           <div className="flex items-center justify-center sm:justify-start gap-0 sm:-translate-x-3">
-            <Image
+            {/* <Image
               src="/logo-light.png"
-              alt="Trackpoint Logo"
+              alt="TrackOra Logo"
               width={80}
               height={80}
               className="hidden dark:block -mr-4"
@@ -21,14 +21,14 @@ const Footer = () => {
 
             <Image
               src="/logo-dark.jpg"
-              alt="Trackpoint Logo"
+              alt="TrackOra Logo"
               width={80}
               height={80}
               className="block dark:hidden -mr-4"
-            />
+            /> */}
 
             <h2 className="text-2xl font-bold leading-tight mt-5">
-              Trackpoint
+              TrackOra
             </h2>
           </div>
 
@@ -85,21 +85,21 @@ const Footer = () => {
 
           <div className="flex justify-center sm:justify-start space-x-4 text-xl mb-2">
             <a
-              href="https://twitter.com/soyam1134"
+              href="https://twitter.com/"
               target="_blank"
               rel="noopener noreferrer"
             >
               <FaTwitter />
             </a>
             <a
-              href="https://github.com/soyammangla"
+              href="https://github.com/bhumikaagarwal09/TrackOra_Major_Project"
               target="_blank"
               rel="noopener noreferrer"
             >
               <FaGithub />
             </a>
             <a
-              href="https://www.linkedin.com/in/soyam-mangla-432b13365/"
+              href="https://www.linkedin.com/in/"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -121,7 +121,7 @@ const Footer = () => {
       </div>
 
       <div className="border-t border-gray-300 dark:border-slate-800 mt-10 pt-6 text-center text-sm flex flex-row items-center justify-center gap-2 text-black dark:text-white">
-        Built for growth • Powered by TrackPoint
+        Built for growth • Powered by TrackOra
       </div>
     </footer>
   );

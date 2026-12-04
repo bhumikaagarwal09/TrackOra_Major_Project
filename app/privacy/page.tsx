@@ -49,8 +49,8 @@ const PrivacyPolicyPage = () => {
             title: "Contact Us",
             description:
               "If you have any questions or concerns about this Privacy Policy, please reach out to us at ",
-            linkText: "soyammangla15@gmail.com",
-            linkHref: "mailto:soyammangla15@gmail.com",
+            linkText: "praveenbhagour21@gmail.com",
+            linkHref: "mailto:praveenbhagour21@gmail.com",
           },
         ].map((section, idx) => (
           <div

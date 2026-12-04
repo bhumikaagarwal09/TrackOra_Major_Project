@@ -44,11 +44,11 @@ export default function HeroSection() {
               <br />
               Grow Faster with
               <br />
-              Trackpoint
+              TrackOra
             </h1>
 
             <p className="mx-auto max-w-md sm:max-w-xl text-base sm:text-lg text-black dark:text-white lg:mx-0">
-              Trackpoint helps teams manage leads, automate follow-ups, and
+              TrackOra helps teams manage leads, automate follow-ups, and
               close more deals — all from one simple CRM dashboard.
             </p>
 
@@ -89,7 +89,7 @@ export default function HeroSection() {
             <div className="relative mx-auto max-w-md sm:max-w-xl lg:max-w-none rounded-2xl border bg-white dark:bg-black dark:border-slate-800 p-2 sm:p-3 shadow-xl">
               <Image
                 src="/dashboard.png"
-                alt="Trackpoint CRM Dashboard"
+                alt="TrackOra CRM Dashboard"
                 width={720}
                 height={480}
                 className="w-full h-auto rounded-xl"

@@ -12,14 +12,14 @@ export default function FAQPage() {
 
   const faqs: FAQItem[] = [
     {
-      question: "What is Trackpoint CRM?",
+      question: "What is TrackOra CRM?",
       answer:
-        "Trackpoint CRM is a modern platform designed to help businesses manage clients, track interactions, and streamline workflows efficiently.",
+        "TrackOra CRM is a modern platform designed to help businesses manage clients, track interactions, and streamline workflows efficiently.",
     },
     {
       question: "Is there a free plan or trial available?",
       answer:
-        "Yes! Trackpoint offers a free plan for individuals and small teams, allowing you to manage up to 10 clients and access core CRM features.",
+        "Yes! TrackOra offers a free plan for individuals and small teams, allowing you to manage up to 10 clients and access core CRM features.",
     },
     {
       question: "Can I upgrade or change my plan anytime?",
@@ -29,17 +29,17 @@ export default function FAQPage() {
     {
       question: "How secure is my data?",
       answer:
-        "Trackpoint uses encrypted data storage, secure authentication, and regular backups to keep your information safe and private.",
+        "TrackOra uses encrypted data storage, secure authentication, and regular backups to keep your information safe and private.",
     },
     {
       question: "Can I collaborate with my team?",
       answer:
-        "Yes. You can invite team members, assign tasks, track client interactions, and collaborate seamlessly within Trackpoint.",
+        "Yes. You can invite team members, assign tasks, track client interactions, and collaborate seamlessly within TrackOra.",
     },
     {
-      question: "Do I need technical skills to use Trackpoint?",
+      question: "Do I need technical skills to use TrackOra?",
       answer:
-        "Not at all. Trackpoint is user-friendly and intuitive, so anyone can start managing clients without technical knowledge.",
+        "Not at all. TrackOra is user-friendly and intuitive, so anyone can start managing clients without technical knowledge.",
     },
   ];
 

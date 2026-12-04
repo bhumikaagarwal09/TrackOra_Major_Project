@@ -1,5 +1,7 @@
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
+import { getServerSession } from "next-auth";
+import { authOptions } from "@/lib/authoptions";
 
 export async function PUT(
   req: Request,
@@ -46,11 +48,25 @@ export async function DELETE(
       return NextResponse.json({ error: "Missing deal ID" }, { status: 400 });
     }
 
-    await prisma.deal.delete({
-      where: { id },
+    const session = await getServerSession(authOptions);
+    if (!session?.user?.email) {
+      return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+    }
+
+    const user = await prisma.user.findUnique({
+      where: { email: session.user.email },
+      select: { id: true },
     });
 
-    return NextResponse.json({ success: true });
+    if (!user) {
+      return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+    }
+
+    const result = await prisma.deal.deleteMany({
+      where: { id, userId: user.id },
+    });
+
+    return NextResponse.json({ success: true, deleted: result.count > 0 });
   } catch (error) {
     console.error("DELETE DEAL ERROR:", error);
     return NextResponse.json(

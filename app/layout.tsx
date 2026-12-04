@@ -1,3 +1,4 @@
+// @ts-expect-error TypeScript may not resolve side-effect CSS imports without a CSS module declaration.
 import "./globals.css";
 import { Geist } from "next/font/google";
 import { Analytics } from "@vercel/analytics/react";
@@ -12,7 +13,7 @@ const geistSans = Geist({
   subsets: ["latin"],
 });
 export const metadata = {
-  title: "TrackPoint CRM",
+  title: "TrackOra CRM",
   description: "Lead management and sales tracking for growing teams.",
   icons: {
     icon: "/favicon.ico",
