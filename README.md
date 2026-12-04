@@ -1,8 +1,8 @@
-# TrackPoint
+# TrackOra
 
 A full-stack CRM (Customer Relationship Management) app built with Next.js, Prisma, and PostgreSQL. Track leads, convert them into deals, move deals through a sales pipeline, manage tasks, and view revenue/conversion reports — with Google OAuth login and a Razorpay-powered paid tier.
 
-**Live demo:** [https://track-point.vercel.app/](https://track-point.vercel.app/)
+**Live demo:** 
 
 ---
 
@@ -42,8 +42,8 @@ A full-stack CRM (Customer Relationship Management) app built with Next.js, Pris
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/<your-username>/TrackPoint.git
-cd TrackPoint
+git clone https://github.com/<your-username>/TrackOra.git
+cd TrackOra
 npm install
 ```
 
